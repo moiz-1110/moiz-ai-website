@@ -1,53 +1,40 @@
 <!doctype html>
-<html lang="nl" data-type="software" data-radius="soft" data-ground="sage" data-buttons="pill" data-motion>
+<html lang="nl" data-type="software" data-radius="soft" data-ground="sage" data-buttons="pill">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Toepassingen: orderverwerking, CRM, DAM en maatwerk-apps | Moiz AI</title>
-<meta name="description" content="Voorbeelden van AI-flows en agents van Moiz AI: orderinvoer, inboxautomatisering, content, leads, CRM, DAM, maatwerk-apps en dashboards.">
+<title>Toepassingen: drie werkdagen in de groothandel | Moiz AI</title>
+<meta name="description" content="Zo werkt de accountmanager, de binnendienst en de directie van een groothandel met Moiz AI: wie bel ik, orders uit de mail, en omzet, marge en klanten die stilvallen.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Toepassingen: orderverwerking, CRM, DAM en maatwerk-apps | Moiz AI">
-<meta property="og:description" content="Voorbeelden van AI-flows en agents van Moiz AI: orderinvoer, inboxautomatisering, content, leads, CRM, DAM, maatwerk-apps en dashboards.">
+<meta property="og:title" content="Toepassingen: drie werkdagen in de groothandel | Moiz AI">
+<meta property="og:description" content="Zo werkt de accountmanager, de binnendienst en de directie van een groothandel met Moiz AI: wie bel ik, orders uit de mail, en omzet, marge en klanten die stilvallen.">
 <meta property="og:image" content="share.jpg">
+<meta property="og:locale" content="nl_NL">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
-<meta name="site-kind" content="software">
-<meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #ffffff; --p-surface: #f1f7f3; --p-ink: #0b1f14; --p-muted: #4f6357;
+  --p-bg: #ffffff; --p-surface: #f4f6f5; --p-ink: #0b1f14; --p-muted: #4f6357;
   --p-accent: #15803d; --p-accent-ink: #ffffff; --p-action: #15803d; --p-action-ink: #ffffff;
   --p-inv-bg: #0b1f14; --p-inv-surface: #192c21; --p-inv-ink: #ffffff; --p-inv-muted: #99a29c;
   --p-inv-accent: #ffffff; --p-inv-accent-ink: #0b1f14; --p-inv-action: #ffffff; --p-inv-action-ink: #0b1f14;
   --font-display: "Urbanist", system-ui, sans-serif;
   --font-text: "Urbanist", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 500;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
+  --font-mono: "Urbanist", system-ui, sans-serif;
+  --display-weight: 800;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.045em;
 }
 </style>
-<link rel="stylesheet" href="assets/ui/base.css">
-<link rel="stylesheet" href="assets/diagrams/diagram.css">
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
-<style>.uc{display:flex;flex-direction:column;gap:var(--s-4);height:100%;min-height:440px}.uc h3{margin:0;font-size:var(--t-lead)}.uc p{margin:0;font-size:17px;line-height:1.55}.uvis{margin-top:auto;background:#fff;border:1px solid rgba(11,31,20,.12);border-radius:14px;padding:6px 18px 8px}.uvis__head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(11,31,20,.12);font-size:15px}.uvis__head b{font-weight:600}.uvis__head span{font-size:13px;padding:3px 10px;border-radius:999px;background:#e3f2e9;color:#15803d;white-space:nowrap}.uvis__row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;font-size:15px;border-bottom:1px solid rgba(11,31,20,.07)}.uvis__row:last-child{border-bottom:0}.uvis__row span{color:#4f6357}.uvis__row b{font-weight:600;text-align:right}@media (max-width:639px){.uc{min-height:0}.uvis{display:none}}</style>
+<link rel="stylesheet" href="assets/moiz.css?v=1">
 <link rel="alternate" hreflang="nl" href="use-cases.html">
 <link rel="alternate" hreflang="en" href="en/use-cases.html">
 <link rel="alternate" hreflang="x-default" href="use-cases.html">
-<style>.how{margin-top:var(--s-3);border-top:1px solid rgba(11,31,20,.12);padding-top:var(--s-3)}.how summary{cursor:pointer;font-weight:600;color:var(--p-accent);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}.how summary::-webkit-details-marker{display:none}.how summary::after{content:"+";font-size:22px;line-height:1}.how[open] summary::after{content:"\2212"}.how ol{margin:var(--s-3) 0;padding-left:1.3em;display:grid;gap:6px;font-size:16px;line-height:1.5}.how p{margin:0;font-size:16px}.uc{height:100%}</style>
-<style>.ucdg{margin-top:auto}.ucdg .panel{--p-h:270px}.uc{min-height:0}</style>
-<style>.ucdg{display:grid;gap:10px}.ucap{margin:0;min-height:2.8em;font-size:14px!important;font-weight:600;color:#15803d;text-align:center;line-height:1.4!important}</style>
 </head>
 <body>
 <header class="nav">
@@ -60,29 +47,28 @@
         <div class="nav__menu">
           <div class="wrap grid">
             <div class="menu-col span-3">
-              <p class="t-label">Fundament</p>
-              <a href="platform.html#data">Productdata (PIM)<span>Eén record per product</span></a>
-              <a href="platform.html#crm">Klantdata (CRM)<span>Klanten, contacten en deals</span></a>
-              <a href="platform.html#dam">Bestanden (DAM)<span>Logo's, foto's, video's, documenten</span></a>
-              <a href="platform.html#connect">Connected systems<span>ERP, webshop, mailboxes</span></a>
+              <p class="t-label">Vier onderdelen</p>
+              <a href="platform.html#klanten">Klanten (CRM)<span>Wie valt stil, wie bestelt minder</span></a>
+              <a href="platform.html#producten">Producten (PIM)<span>Overal dezelfde gegevens</span></a>
+              <a href="platform.html#orders">Orders<span>Van mail naar Exact</span></a>
+              <a href="platform.html#inzicht">Inzicht<span>Omzet, marge en voorraad</span></a>
             </div>
             <div class="menu-col span-3">
-              <p class="t-label">Daarbovenop</p>
-              <a href="platform.html#flows">AI flows and agents<span>Orders, mail, content en leads</span></a>
-              <a href="platform.html#apps">Maatwerk-apps<span>Orderinvoer, planning, agenda</span></a>
-              <a href="platform.html#dashboards">Dashboards en toegang<span>De juiste weergave per rol</span></a>
+              <p class="t-label">Daaromheen</p>
+              <a href="platform.html#koppelingen">Koppelingen<span>Exact Online en meer</span></a>
+              <a href="platform.html#veilig">Veilig<span>Eigen omgeving, toegang per rol</span></a>
             </div>
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="about.html">Wat is Moiz AI</a></div>
       <div class="nav__item"><a class="nav__link" href="use-cases.html" aria-current="page">Toepassingen</a></div>
       <div class="nav__item"><a class="nav__link" href="pricing.html">Prijzen</a></div>
+      <div class="nav__item"><a class="nav__link" href="about.html">Over ons</a></div>
       <div class="nav__item"><a class="nav__link" href="contact.html">Contact</a></div>
     </nav>
     <div class="nav__actions">
       <a class="nav__link" href="en/use-cases.html" hreflang="en" lang="en">English</a>
-      <a class="btn btn--primary" href="contact.html#book">Plan een kennismaking</a>
+      <a class="btn btn--primary" href="contact.html#book">Plan een demo</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -91,85 +77,63 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-    <div class="wrap">
-      <div class="hero-text grid hero-split">
-        <div class="hero-copy span-6">
-          <h1 id="hero-h">Toepassingen voor AI-flows en agents</h1>
-          <p class="t-lead">Twaalf voorbeelden van wat we bouwen, van data opschonen tot AI-agents die content schrijven, leads vinden en je mailbox afhandelen.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="contact.html#book">Plan een kennismaking</a><a class="btn btn--secondary" href="pricing.html">Bekijk de prijzen</a></div>
-        </div>
-        <div class="hero-visual span-6 start-7"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "alt": "Een ordermail gaat naar de AI-flow, die de order leest, in het ERP aanmaakt en de klant meteen antwoordt.", "input": {"label": "Inbox", "icon": "gmail", "sub": "orders@"}, "core": {"label": "AI-flow", "icon": "ui:bot"}, "lanes": [{"label": "Gelezen", "icon": "ui:file-text", "sub": "Orderregels"}, {"label": "Aangemaakt", "icon": "ui:database", "sub": "In het ERP"}, {"label": "Concept", "icon": "ui:pen-line", "sub": "Antwoord"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div></div>
+<div class="mz-page">
+  <section class="mz-hero mz-hero--page" aria-labelledby="hero-h">
+    <div class="mz-wrap mz-hero__grid">
+      <div class="mz-hero__copy">
+        <h1 class="mz-h1" id="hero-h">Drie werkdagen met Moiz AI.</h1>
+        <p class="mz-lead">Zo ziet een dag eruit voor de accountmanager, de binnendienst en de directie. De klant in het voorbeeld is verzonnen.</p>
+        <div class="mz-cta"><div class="mz-cta__main"><a class="btn btn--primary btn--lg" href="contact.html#book">Plan een demo</a><p class="mz-note">Gratis, 30 minuten</p></div><a class="mz-a mz-a--arrow" href="platform.html">Bekijk het platform</a></div>
       </div>
     </div>
   </section>
-  <section class="section" id="cases" style="--hm: 2" aria-labelledby="cases-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="cases-h">Orders en mail die we automatiseren</h2></div>
-      <div class="grid uc-grid-start"><div class="span-4"><article class="card uc"><h3>Leest orders uit mail en pdf</h3>
-      <p><b>Uitdaging.</b> Orders komen binnen per mail en pdf en worden met de hand ingetypt.</p><p><b>Wat we bouwen.</b> Een AI-flow leest elke order, herkent klant en producten en maakt de order aan in je systeem.</p><p><b>Resultaat.</b> Minder typen, minder fouten en medewerkers die ander werk kunnen doen.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Order-flow: Mail, Pdf, Webshop → Order, Antwoord", "sources": [{"label": "Mail", "icon": "gmail"}, {"label": "Pdf", "icon": "pdf"}, {"label": "Webshop", "icon": "shopify"}], "core": {"label": "Order-flow", "icon": "ui:bot"}, "targets": [{"label": "Order", "icon": "ui:database"}, {"label": "Antwoord", "icon": "ui:pen-line"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Mail, Pdf, Webshop → Order-flow → Order, Antwoord</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Een order komt binnen per mail of pdf.</li><li>De AI-flow leest de tekst en bijlage en haalt klant, producten en aantallen eruit.</li><li>Hij zoekt de klant en producten op in de ene bron, zodat prijzen kloppen.</li><li>De order wordt aangemaakt en er staat een antwoord klaar.</li></ol><p><b>Wie houdt de regie.</b> Jij of een collega keurt af wat onduidelijk is. Alleen duidelijke orders gaan automatisch door.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Beantwoordt de inbox en klachten</h3>
-      <p><b>Uitdaging.</b> Mailboxen vol vragen en klachten die gesorteerd en beantwoord moeten worden.</p><p><b>Wat we bouwen.</b> AI deelt elk bericht in, schrijft een antwoord op basis van je eigen data en geeft lastige gevallen door aan een medewerker.</p><p><b>Resultaat.</b> Snelle, consistente antwoorden en er glipt niets door.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Inbox-agent: Inbox, CRM, Orderlijst → Antwoord, Collega", "sources": [{"label": "Inbox", "icon": "gmail"}, {"label": "CRM", "icon": "hubspot"}, {"label": "Orderlijst", "icon": "google-sheets"}], "core": {"label": "Inbox-agent", "icon": "ui:bot"}, "targets": [{"label": "Antwoord", "icon": "ui:pen-line"}, {"label": "Collega", "icon": "ui:share-2"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Inbox, CRM, Orderlijst → Inbox-agent → Antwoord, Collega</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Een bericht komt binnen in de inbox.</li><li>De agent bepaalt of het een vraag, klacht of order is.</li><li>Hij zoekt de gegevens van de klant op en schrijft een antwoord.</li><li>Gewone vragen gaan direct weg, lastige gevallen gaan naar een medewerker.</li></ol><p><b>Wie houdt de regie.</b> Jij bepaalt welke berichten automatisch beantwoord mogen worden en welke eerst langs een mens gaan.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Voert orders in bij de klant</h3>
-      <p><b>Uitdaging.</b> Een accountmanager moet terug naar kantoor om een order te plaatsen.</p><p><b>Wat we bouwen.</b> Een interne app waarin de accountmanager ter plekke de order voor de klant aanmaakt.</p><p><b>Resultaat.</b> De order staat er tijdens het bezoek, met de juiste prijzen.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Order-app: Klant, Prijzen, Voorraad → Order, Bevestiging", "sources": [{"label": "Klant", "icon": "hubspot"}, {"label": "Prijzen", "icon": "google-sheets"}, {"label": "Voorraad", "icon": "ui:database"}], "core": {"label": "Order-app", "icon": "ui:bot"}, "targets": [{"label": "Order", "icon": "ui:database"}, {"label": "Bevestiging", "icon": "gmail"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Klant, Prijzen, Voorraad → Order-app → Order, Bevestiging</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>De accountmanager opent de app bij de klant.</li><li>De klant en de juiste prijzen komen uit de ene bron.</li><li>De order wordt ter plekke ingevuld.</li><li>Bij opslaan staat de order direct in je systeem.</li></ol><p><b>Wie houdt de regie.</b> Prijzen en klantafspraken staan vast, dus de accountmanager kan er niets verkeerds invullen.</p></details></article></div></div>
+  <section class="mz-sec" id="accountmanager" aria-labelledby="accountmanager-h">
+    <div class="mz-wrap day">
+      <div class="day__who"><p class="mz-kicker">De accountmanager</p><h2 class="mz-h2" id="accountmanager-h">Wie bel ik vandaag?</h2></div>
+      <ol class="day__list"><li><span class="day__t">Maandagochtend</span><p><b>De lijst staat klaar.</b>Je ziet welke klanten je moet bellen, met de reden en een bedrag erbij.</p></li><li><span class="day__t">Voor het gesprek</span><p><b>Je weet waarom je belt.</b>Bijvoorbeeld: Van den Berg Interieur bestelt normaal elke 6 weken en is nu 10 weken stil.</p></li><li><span class="day__t">Aan de telefoon</span><p><b>Je hebt een advies bij de hand.</b>Bij elke kans staat een advies. Jij beslist wat je ermee doet.</p></li></ol>
     </div>
   </section>
-  <section class="section" id="data-cases" style="--hm: 2" aria-labelledby="data-cases-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="data-cases-h">Data, klanten en bestanden</h2></div>
-      <div class="grid uc-grid-start"><div class="span-4"><article class="card uc"><h3>Houdt product- en klantdata gelijk</h3>
-      <p><b>Uitdaging.</b> Product- en klantinformatie verschilt tussen ERP, webshop en CRM.</p><p><b>Wat we bouwen.</b> Een centraal PIM en één klantdefinitie, gesynchroniseerd met elk systeem.</p><p><b>Resultaat.</b> Alle systemen tonen dezelfde data en AI werkt met de juiste gegevens.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Platform: ERP, Webshop, CRM → Gelijk, Dashboard", "sources": [{"label": "ERP", "icon": "ui:database"}, {"label": "Webshop", "icon": "shopify"}, {"label": "CRM", "icon": "hubspot"}], "core": {"label": "Platform", "icon": "ui:bot"}, "targets": [{"label": "Gelijk", "icon": "ui:refresh-cw"}, {"label": "Dashboard", "icon": "ui:chart-column"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">ERP, Webshop, CRM → Platform → Gelijk, Dashboard</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Je wijzigt een product of prijs op één plek.</li><li>Het platform zet de wijziging door naar webshop, CRM en andere systemen.</li><li>Elk systeem toont daarna dezelfde gegevens.</li><li>Wijkt er iets af, dan zie je dat meteen.</li></ol><p><b>Wie houdt de regie.</b> Eén bron bepaalt wat klopt. Alle andere systemen volgen.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Legt vast wat een klant is</h3>
-      <p><b>Uitdaging.</b> Elk systeem heeft zijn eigen versie van de klant, met dubbelen en misvormde data.</p><p><b>Wat we bouwen.</b> Eén klantdefinitie in ons centrale systeem voor core data, met records opgeschoond, samengevoegd en gestructureerd.</p><p><b>Resultaat.</b> Verkoop, service en finance zien dezelfde klant.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Opschoon-flow: CRM, Webshop, Sheets → Eén klant, Schoon", "sources": [{"label": "CRM", "icon": "hubspot"}, {"label": "Webshop", "icon": "shopify"}, {"label": "Sheets", "icon": "google-sheets"}], "core": {"label": "Opschoon-flow", "icon": "ui:bot"}, "targets": [{"label": "Eén klant", "icon": "ui:database"}, {"label": "Schoon", "icon": "ui:list-checks"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">CRM, Webshop, Sheets → Opschoon-flow → Eén klant, Schoon</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>We verzamelen de klanten uit al je systemen.</li><li>Dubbele en afwijkende records worden herkend.</li><li>Ze worden samengevoegd tot één klantrecord.</li><li>Nieuwe klanten volgen vanaf nu dezelfde definitie.</li></ol><p><b>Wie houdt de regie.</b> Je keurt de eerste opschoonronde goed. Daarna houdt het platform het bij.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Houdt merkbestanden in één bibliotheek</h3>
-      <p><b>Uitdaging.</b> Logo's, foto's en brochures staan verspreid over schijven en mailboxen.</p><p><b>Wat we bouwen.</b> Een DAM waar bestanden één keer worden opgeslagen, getagd, goedgekeurd en aan het product gekoppeld.</p><p><b>Resultaat.</b> Iedereen gebruikt het juiste, goedgekeurde bestand.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Bestanden-flow: Foto's, Brochures, Mail → Getagd, Bibliotheek", "sources": [{"label": "Foto's", "icon": "ui:image"}, {"label": "Brochures", "icon": "pdf"}, {"label": "Mail", "icon": "gmail"}], "core": {"label": "Bestanden-flow", "icon": "ui:bot"}, "targets": [{"label": "Getagd", "icon": "ui:tags"}, {"label": "Bibliotheek", "icon": "ui:database"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Foto's, Brochures, Mail → Bestanden-flow → Getagd, Bibliotheek</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Je uploadt bestanden of laat ze koppelen vanuit mail en schijf.</li><li>Elk bestand krijgt tags en wordt aan het juiste product of de juiste klant gekoppeld.</li><li>Een medewerker keurt bestanden goed.</li><li>Teams en flows gebruiken alleen goedgekeurde bestanden.</li></ol><p><b>Wie houdt de regie.</b> Alleen goedgekeurde versies zijn zichtbaar voor je team en voor je agents.</p></details></article></div></div>
+  <section class="mz-sec" id="binnendienst" aria-labelledby="binnendienst-h">
+    <div class="mz-wrap day">
+      <div class="day__who"><p class="mz-kicker">De binnendienst</p><h2 class="mz-h2" id="binnendienst-h">Orders uit de mail, zonder overtypen.</h2></div>
+      <ol class="day__list"><li><span class="day__t">Mail komt binnen</span><p><b>De bestelling wordt gelezen.</b>Het platform leest de mail en de bijlage.</p></li><li><span class="day__t">Daarna</span><p><b>De order staat klaar.</b>Klant en product zijn opgezocht. De order is klaargezet voor Exact.</p></li><li><span class="day__t">Jij controleert</span><p><b>Je keurt goed.</b>Pas na jouw akkoord gaat de order naar Exact.</p></li></ol>
     </div>
   </section>
-  <section class="section" id="app-cases" style="--hm: 2" aria-labelledby="app-cases-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="app-cases-h">Apps en dashboards voor teams</h2></div>
-      <div class="grid uc-grid-start"><div class="span-4"><article class="card uc"><h3>Plant de week</h3>
-      <p><b>Uitdaging.</b> Planning leeft in spreadsheets en gedeelde agenda's.</p><p><b>Wat we bouwen.</b> Een planbord en agenda-app rond jouw team.</p><p><b>Resultaat.</b> Eén duidelijk overzicht van wie wat doet en wanneer.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Plan-app: Orders, Afspraken, Planning → Planbord, Agenda", "sources": [{"label": "Orders", "icon": "ui:database"}, {"label": "Afspraken", "icon": "gmail"}, {"label": "Planning", "icon": "google-sheets"}], "core": {"label": "Plan-app", "icon": "ui:bot"}, "targets": [{"label": "Planbord", "icon": "ui:list-checks"}, {"label": "Agenda", "icon": "ui:refresh-cw"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Orders, Afspraken, Planning → Plan-app → Planbord, Agenda</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Planning komt uit je orders, leveringen en klantafspraken.</li><li>Je ziet de week op één planbord.</li><li>Een wijziging in een order past de planning aan.</li><li>Iedereen ziet dezelfde, actuele agenda.</li></ol><p><b>Wie houdt de regie.</b> Je team past de planning aan. De app volgt je manier van werken.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Geeft elke rol een eigen dashboard</h3>
-      <p><b>Uitdaging.</b> Rapportages zijn verspreid en niet iedereen hoort alles te zien.</p><p><b>Wat we bouwen.</b> Dashboards per rol, beheerd in de administratie.</p><p><b>Resultaat.</b> Managers zien alles, een verkoopmedewerker ziet de omzet niet.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Dashboard-app: Orders, CRM, Cijfers → Manager, Verkoop", "sources": [{"label": "Orders", "icon": "ui:database"}, {"label": "CRM", "icon": "hubspot"}, {"label": "Cijfers", "icon": "google-sheets"}], "core": {"label": "Dashboard-app", "icon": "ui:bot"}, "targets": [{"label": "Manager", "icon": "ui:chart-column"}, {"label": "Verkoop", "icon": "ui:list-checks"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Orders, CRM, Cijfers → Dashboard-app → Manager, Verkoop</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>De beheerder kiest per rol wat zichtbaar is.</li><li>Elke medewerker logt in en ziet alleen zijn of haar weergave.</li><li>Cijfers komen uit dezelfde bron voor iedereen.</li><li>Een rol aanpassen is een kwestie van een schakelaar.</li></ol><p><b>Wie houdt de regie.</b> De beheerder houdt de toegang in handen, bijvoorbeeld om omzet en kostprijzen af te schermen.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Vervangt dure software</h3>
-      <p><b>Uitdaging.</b> Je betaalt voor een grote applicatie en gebruikt er een klein deel van.</p><p><b>Wat we bouwen.</b> De functies die je nodig hebt, nagebouwd als app op je eigen data.</p><p><b>Resultaat.</b> Lagere kosten en een tool die bij je proces past.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Eigen app: Software, Sheets, Mail → Herbouwd, Besparing", "sources": [{"label": "Software", "icon": "ui:file-text"}, {"label": "Sheets", "icon": "google-sheets"}, {"label": "Mail", "icon": "gmail"}], "core": {"label": "Eigen app", "icon": "ui:bot"}, "targets": [{"label": "Herbouwd", "icon": "ui:pen-line"}, {"label": "Besparing", "icon": "ui:chart-column"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Software, Sheets, Mail → Eigen app → Herbouwd, Besparing</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>We kijken welk deel van je dure software je echt gebruikt.</li><li>We bouwen die functies als app op je eigen data.</li><li>Je test de app naast je huidige pakket.</li><li>Pas als het werkt, stop je met de licentie.</li></ol><p><b>Wie houdt de regie.</b> Jij beslist wanneer je overstapt. Er is geen verplichting om iets uit te zetten.</p></details></article></div></div>
+  <section class="mz-sec" id="directie" aria-labelledby="directie-h">
+    <div class="mz-wrap day">
+      <div class="day__who"><p class="mz-kicker">De directie</p><h2 class="mz-h2" id="directie-h">Omzet, marge en klanten die stilvallen.</h2></div>
+      <ol class="day__list"><li><span class="day__t">Omzet en marge</span><p><b>Je ziet wat er verdiend wordt.</b>Per maand, per merk en per product.</p></li><li><span class="day__t">Klanten</span><p><b>Je ziet wie stilvalt.</b>En welke klanten minder bestellen, voordat de omzet weg is.</p></li><li><span class="day__t">Voorraad</span><p><b>Je ziet wat bijna op is.</b>Wanneer een product op is en wanneer je moet bijbestellen.</p></li></ol>
     </div>
   </section>
-  <section class="section" id="agent-cases" style="--hm: 2" aria-labelledby="agent-cases-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="agent-cases-h">Agents en apps in plaats van dure software</h2></div>
-      <div class="grid uc-grid-start"><div class="span-4"><article class="card uc"><h3>Schrijft content met een content-agent</h3>
-      <p><b>Uitdaging.</b> Productteksten, nieuwsbrieven en posts worden met de hand geschreven en elk kanaal zegt iets anders.</p><p><b>Wat we bouwen.</b> Een content-agent die schrijft vanuit je afgestemde product- en merkdata, waarna een medewerker goedkeurt.</p><p><b>Resultaat.</b> Meer content, consistent over kanalen, in minder tijd.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Content-agent: Productdata, Merkstijl, Kalender → Tekst, Kanalen", "sources": [{"label": "Productdata", "icon": "ui:database"}, {"label": "Merkstijl", "icon": "ui:image"}, {"label": "Kalender", "icon": "google-sheets"}], "core": {"label": "Content-agent", "icon": "ui:bot"}, "targets": [{"label": "Tekst", "icon": "ui:pen-line"}, {"label": "Kanalen", "icon": "ui:share-2"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Productdata, Merkstijl, Kalender → Content-agent → Tekst, Kanalen</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>De agent haalt product- en merkdata uit de ene bron.</li><li>Hij schrijft een tekst in jouw toon en stijl.</li><li>De tekst komt als concept bij een medewerker.</li><li>Na goedkeuring gaat hij naar het kanaal waar hij hoort.</li></ol><p><b>Wie houdt de regie.</b> Niets wordt gepubliceerd zonder jouw goedkeuring.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Vindt leads in je klantenbestand</h3>
-      <p><b>Uitdaging.</b> Je klantenbestand bevat kopers die nooit iets van je horen, maar niemand heeft tijd om te kijken.</p><p><b>Wat we bouwen.</b> Een agent die klanten en orderhistorie over je systemen analyseert en de kansrijke leads op een rij zet.</p><p><b>Resultaat.</b> Verkoop besteedt tijd aan de klanten die het meest waarschijnlijk kopen.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Lead-agent: CRM, Orders, Sheets → Leads, Bericht", "sources": [{"label": "CRM", "icon": "hubspot"}, {"label": "Orders", "icon": "shopify"}, {"label": "Sheets", "icon": "google-sheets"}], "core": {"label": "Lead-agent", "icon": "ui:bot"}, "targets": [{"label": "Leads", "icon": "ui:list-checks"}, {"label": "Bericht", "icon": "ui:pen-line"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">CRM, Orders, Sheets → Lead-agent → Leads, Bericht</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>De agent leest klanten en orderhistorie uit de ene bron.</li><li>Hij zoekt patronen, zoals klanten die lang niet bestelden.</li><li>Hij zet de kansrijkste leads op een rij.</li><li>Verkoop krijgt een lijst met een voorgestelde volgende stap.</li></ol><p><b>Wie houdt de regie.</b> Je team beslist wie het belt of mailt. De agent maakt alleen de lijst.</p></details></article></div><div class="span-4"><article class="card uc"><h3>Beheert verlof in een HR-app</h3>
-      <p><b>Uitdaging.</b> Medewerkers vragen verlof via mail en een duur HR-pakket doet veel meer dan je nodig hebt.</p><p><b>Wat we bouwen.</b> Een eigen HR-app waarin medewerkers vakantie aanvragen en beheren, met goedkeuring door de manager.</p><p><b>Resultaat.</b> Verlof is voor iedereen duidelijk, zonder licentiekosten.</p><div class="ucdg"><div class="panel"><div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "bowtie", "alt": "Verlof-app: Aanvraag, Saldo, Mail → Goedkeuring, Agenda", "sources": [{"label": "Aanvraag", "icon": "ui:file-text"}, {"label": "Saldo", "icon": "google-sheets"}, {"label": "Mail", "icon": "gmail"}], "core": {"label": "Verlof-app", "icon": "ui:bot"}, "targets": [{"label": "Goedkeuring", "icon": "ui:list-checks"}, {"label": "Agenda", "icon": "ui:refresh-cw"}], "ground": "none", "motion": {"pulse": "none"}}</script></div></div><p class="ucap">Aanvraag, Saldo, Mail → Verlof-app → Goedkeuring, Agenda</p></div><details class="how"><summary>Hoe werkt het?</summary><ol><li>Een medewerker vraagt verlof aan in de app.</li><li>De manager krijgt een melding en keurt goed of af.</li><li>Bij goedkeuring wordt de agenda bijgewerkt.</li><li>Het saldo van de medewerker klopt direct.</li></ol><p><b>Wie houdt de regie.</b> Regels, zoals het aantal dagen, stel je zelf in. Geen duur HR-pakket nodig.</p></details></article></div></div>
-    </div>
-  </section>
-
+</div>
 </main>
 
-<footer class="footer closing" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h">Zet je volgende stap in AI</h2>
-        <p>Vertel welke systemen je gebruikt. We nemen altijd binnen 24 uur contact op.</p>
-      </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="contact.html#book">Plan een kennismaking<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+<footer class="mz-dark" aria-labelledby="close-h">
+  <div class="mz-wrap">
+    <div class="mz-dark__cta">
+      <h2 class="mz-h2" id="close-h">Benieuwd naar je eigen maandaglijst?</h2>
+      <p>In 30 minuten zie je het platform en hoor je hoe je start. Gratis en zonder verplichting.</p>
+      <div class="mz-cta"><div class="mz-cta__main"><a class="btn btn--primary btn--lg" href="contact.html#book">Plan een demo</a><p class="mz-note">Gratis, 30 minuten</p></div><a class="mz-a mz-a--arrow" href="https://wa.me/31650254078">Of stuur een WhatsApp</a></div>
     </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-6 stack-4">
-          <a class="nav__logo" href="index.html"><span class="mark mark--initial" aria-hidden="true">M</span>Moiz AI</a>
-          <p class="footer__lede">AI-flows en agents, gebouwd op data die over je systemen is afgestemd.</p>
-        </div>
-        <div class="span-3 start-7 footer__col"><h3>Platform</h3><ul><li><a href="platform.html#data">Productdata (PIM)</a></li><li><a href="platform.html#crm">Klantdata (CRM)</a></li><li><a href="platform.html#dam">Bestanden (DAM)</a></li><li><a href="platform.html#flows">AI-flows</a></li><li><a href="platform.html#apps">Maatwerk-apps</a></li><li><a href="platform.html#dashboards">Dashboards</a></li></ul></div>
-        <div class="span-3 footer__col"><h3>Bedrijf</h3><ul><li><a href="about.html">Wat is Moiz AI</a></li><li><a href="use-cases.html">Toepassingen</a></li><li><a href="pricing.html">Prijzen</a></li><li><a href="contact.html">Contact</a></li><li><a href="mailto:info@moiz-ai.nl">info@moiz-ai.nl</a></li></ul></div>
+    <div class="mz-foot">
+      <div>
+        <a class="mz-foot__logo" href="index.html"><span class="mark mark--initial" aria-hidden="true">M</span>Moiz AI</a>
+        <p>Het AI-platform voor de verkoop van handelsbedrijven.</p>
       </div>
-      <div class="footer__legal">
-        <span>&copy; <span id="year">2026</span> Moiz AI</span>
-        <a class="link" href="en/use-cases.html" hreflang="en" lang="en">English</a>
-      </div>
+      <div><h3>Platform</h3><ul><li><a href="platform.html#klanten">Klanten (CRM)</a></li><li><a href="platform.html#producten">Producten (PIM)</a></li><li><a href="platform.html#orders">Orders</a></li><li><a href="platform.html#inzicht">Inzicht</a></li><li><a href="platform.html#koppelingen">Koppelingen</a></li></ul></div>
+      <div><h3>Bedrijf</h3><ul><li><a href="use-cases.html">Toepassingen</a></li><li><a href="pricing.html">Prijzen</a></li><li><a href="about.html">Over ons</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="contact.html#book">Plan een demo</a></li><li><a href="tel:+31650254078">06 50 25 40 78</a></li><li><a href="https://wa.me/31650254078" rel="noopener">WhatsApp</a></li><li><a href="mailto:info@moiz-ai.nl">info@moiz-ai.nl</a></li></ul></div>
+    </div>
+    <!-- TODO: vestigingsadres toevoegen zodra Moos het aanlevert. -->
+    <div class="mz-legal">
+      <span>&copy; <span id="year">2026</span> Moiz AI</span>
+      <span>KvK 42225020</span>
+      <span>Btw-nummer NL005599291B88</span>
+      <a href="en/use-cases.html" hreflang="en" lang="en">English</a>
     </div>
   </div>
 </footer>
 <script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
-<script type="module" src="assets/diagrams/mount.js"></script>
+<script defer src="assets/moiz.js?v=1"></script>
 </body>
 </html>
