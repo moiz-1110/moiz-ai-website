@@ -1,34 +1,30 @@
-# Website: Prive AI platform
+# Website: Moiz AI, het AI-platform voor de verkoop van handelsbedrijven
 
-Dit document beschrijft wat de website is, wat erop moet staan, hoe hij eruit ziet en hoe hij live gaat. Gebruik het als opdracht voor jezelf, een webdesigner of een AI-bouwtool.
+Dit document beschrijft wat de website is, wat erop staat, hoe hij eruit ziet en hoe hij live gaat.
 
 ## 1. Doel van de site
 
-Eén pagina die een operationeel B2B-bedrijf in een paar seconden laat snappen wat we doen, met één actie: **een demo van 30 minuten plannen**.
+De site verkoopt één product: **het AI-platform voor de verkoop van handelsbedrijven**. Een bezoeker snapt binnen vijf seconden voor wie het is en wat het oplevert, en heeft één actie: **een demo plannen** (gratis, 30 minuten).
 
-De site is simpel en duidelijk. Korte blokken, weinig tekst, één boodschap per blok.
+## 2. Het verhaal
 
-## 2. De kern
-
-> Wij maken je bedrijf klaar voor AI: eerst je data en systemen op orde en gekoppeld, daarna bouwen en beheren wij de flows en agents die je tijd opleveren.
-
-- Alle applicaties van het bedrijf worden aangesloten op één platform.
-- Data wordt centraal beheerd (PIM, CRM, DAM).
-- Daarbovenop bouwen en beheren wij flows, apps, agents en een dashboard.
-- Het bedrijf bespaart uren, kosten en fouten, krijgt betere kwaliteit en meer inzicht. Alles op één plek en controleerbaar.
-- Onderscheid: de klant kan veel zelf, maar wij beginnen bij data-begrip en beheren het daarna. Daardoor is de kwaliteit beter en blijft het werken.
-- Uitleg in één beeld: "De IT-partner regelde je netwerk. Wij regelen je AI." (Managed AI Service Provider)
-- Doelgroep: operationele B2B-bedrijven. Eén focus, geen aparte pagina's per branche.
+- **Voor wie:** kleinere Nederlandse handelsbedrijven en groothandels met vaste zakelijke klanten, die met Exact Online werken.
+- **Hoofdbelofte:** "Elke maandag weet je welke klanten je moet bellen, en waarom."
+- **Wat het is:** klanten, producten en orders op één plek, met AI die het voorwerk doet.
+- **Vier onderdelen:** Klanten (CRM), Producten (PIM), Orders en Inzicht.
+- **Hoe je start:** het platform werkt bovenop Exact. Je hoeft je huidige systemen niet meteen te vervangen. Eerst kijken we samen hoe de gegevens ervoor staan.
+- **Wie beslist:** AI bereidt voor. Een medewerker keurt goed voordat er iets naar een ander programma of naar een klant gaat.
 
 ## 3. Regels voor de teksten
 
-- Geen cijfers. Wel: "we besparen uren, kosten en fouten".
-- Geen prijzen. Alleen drie niveaus zonder bedragen. Prijs komt in het demo-gesprek.
-- Geen concurrenten noemen.
-- Geen referentie met naam. Het voorbeeld is anoniem.
-- Geen jargon. PIM, CRM en DAM zijn "waar we je data neerzetten", niet drie losse producten.
-- Eén knop op de hele site: "Plan een demo".
-- Alle teksten, logo's en beeld zijn eigen werk. Nooit iets van een andere site overnemen.
+- Je en jij, korte zinnen, gewone taal. Geen AI-hype. CRM en PIM mogen, met één keer uitleg: klanten en producten.
+- **Prijzen:** op de site staan alleen €1.495 per maand en, zolang de actie loopt, €1.045 per maand. Altijd exclusief btw, en dat staat erbij. Geen bedrag of uurtarief voor het inrichten, geen interne kosten, uren of marges.
+- **Actie eerste drie klanten:** staat aan of uit op één plek, `ACTIE_EERSTE_DRIE_KLANTEN` in `assets/moiz.js`. Op `false` verdwijnt het blok in beide talen. Geen aftelklok en geen aantal vrije plekken.
+- Verzin niets: geen klantnamen, resultaten, reviews, levertijden, certificaten of garanties. Ontbreekt iets, zet dan `<!-- TODO: ... -->` in de code. Een TODO is nooit zichtbaar op de site.
+- Voorbeeldschermen zijn gewone HTML met verzonnen bedrijfsnamen en bedragen, en dragen zichtbaar het label "Voorbeeld".
+- Beloof geen agenda, leadzoeker, routeplanning, prijsadvies of automatisch mailen naar klanten.
+- Geen concurrenten noemen. Alle teksten en beeld zijn eigen werk.
+- Eén hoofdknop op de hele site: "Plan een demo", met klein eronder "Gratis, 30 minuten".
 
 ## 4. Data, EU en privacy
 
@@ -58,72 +54,51 @@ Controleer vóór livegang:
 
 Klopt een van deze punten niet, schrijf dan "ons platform draait in de EU" en laat "alle data en AI in de EU" weg.
 
-## 5. Opbouw van de pagina
+## 5. Pagina's
 
-1. **Hero**: kop "Maak je bedrijf klaar voor AI.", één zin subkop, knop "Plan een demo".
-2. **Het probleem**: systemen praten niet met elkaar, data is niet klaar voor AI, medewerkers typen over. Drie korte punten met icoon.
-3. **Hoe het werkt in drie stappen**: data op orde, systemen koppelen, flows en agents doen het werk.
-4. **Eén concreet voorbeeld (anoniem)**: mail binnen, AI leest hem, concept-order in het ERP, medewerker klikt op goedkeuren. Als screenshot of korte animatie.
-5. **Wat je krijgt**: flows, apps, dashboard, beheer. Vier blokken met één zin elk.
-6. **Vertrouwen**: mens keurt altijd goed, data per bedrijf gescheiden, data en AI in de EU (zie sectie 4).
-7. **Abonnementen**: Starter, Groei, Pro (namen voorlopig), zonder bedragen, elk met de knop "Plan een demo".
-8. **Veelgestelde vragen**: "Kunnen we dit niet zelf?", "Wat als de AI een fout maakt?", "Waar staat mijn data?", "Hoe lang duurt het voor we starten?"
-9. **Afsluiting**: korte zin en nog een keer "Plan een demo".
+| Pagina | Inhoud |
+|---|---|
+| `index.html` | Hero met de maandaglijst, herken je dit, vier onderdelen, schakelaars per functie, data op orde, prijs kort, veelgestelde vragen |
+| `platform.html` | Klanten, Producten, Orders en Inzicht, elk met één voorbeeldscherm en één voorbeeld. Daarna koppelingen en veiligheid |
+| `pricing.html` | €1.495 per maand en wat erin zit, de actie, inrichten in vier stappen, voorwaarden, veelgestelde vragen |
+| `use-cases.html` | Drie werkdagen: accountmanager, binnendienst en directie |
+| `about.html` | Moos Dekker, oprichter. Je praat direct met degene die het bouwt |
+| `contact.html` | Demo plannen: formulier, bellen, WhatsApp en mail |
+| `privacy.html` | Privacyverklaring: alleen wat de site echt doet |
 
-Footer: bedrijfsnaam, contact, privacyverklaring, cookie-instellingen.
+Elke pagina staat ook in het Engels in `en/`, met dezelfde bedragen. Het verborgen blok `#clients` op de homepage blijft verborgen tot er klantnamen zijn.
 
 ## 6. Stijl
 
-- Gevoel: rustig, helder, betrouwbaar, modern. Geen AI-hype (geen robots, geen neonpaars, geen sterretjes).
-- Kleur: één hoofdkleur, neutrale tinten (wit, lichtgrijs, donkergrijs) en één accentkleur voor de knop.
-- Lettertype: één schreefloos lettertype, bijvoorbeeld Inter. Grote, duidelijke koppen.
-- Veel witruimte.
-- Beeld: echte schermen van het platform (anoniem) en eenvoudige schema's. Geen stockfoto's.
-- Toon: gewone taal, "je" en "jouw", korte zinnen.
-- Mobiel: werkt net zo goed op een telefoon, de knop is altijd snel te bereiken.
+- Groot, rustig en direct: grote vette koppen van maximaal acht woorden, veel witruimte, één boodschap per blok.
+- Kleuren: wit, bijna-zwart en groen `#15803d`. Groen alleen voor knoppen, keuzes en wat actief is.
+- Lettertype: Urbanist. Lijnen en ruimte in plaats van kaarten en schaduwen.
+- **Herkenningspunt: de maandaglijst.** Een strakke lijst met klanten, een reden om te bellen en een bedrag. In de hero en op de platformpagina.
+- Eén donker blok per pagina: contact en footer onderaan.
+- Weinig beweging, en uit bij `prefers-reduced-motion`. Geen stockfoto's.
 
 ## 7. Techniek
 
-- Statische site met Astro (of gewone HTML met Tailwind). Geen backend.
-- Eén repo voor de site, los van de platformcode.
-- Snel en licht, goede laadtijd.
-- Demo plannen via een boekingstool die in de EU verwerkt (bijvoorbeeld Cal.com met EU-regio). Zo slaan we zelf geen persoonsgegevens op.
-- Analytics zonder cookies (Cloudflare Web Analytics). Cookiebanner alleen als er andere niet-noodzakelijke cookies zijn.
-- Privacyverklaring op de site.
-- Geen geheimen in de repo. Alleen publieke content en publieke sleutels.
+- Statische site met gewone HTML, zonder build-stap en zonder backend.
+- De header, footer en styling staan los in elke pagina. Voer een gedeelde wijziging dus in elke pagina door, ook in `en/`.
+- `assets/system.css` en `assets/system.js` zijn de basis (menu, knoppen, formulier). `assets/moiz.css` is de eigen stijl en `assets/moiz.js` bevat de schakelaars en de actie.
+- `_headers` zet bestanden in `/assets/` een jaar in de cache. Wijzig je daar iets, verhoog dan de versie in elke pagina, bijvoorbeeld `moiz.css?v=2`.
+- Het contactformulier gebruikt nu `mailto:` en opent het mailprogramma van de bezoeker. `assets/system.js` verstuurt het formulier zelf zodra `data-endpoint` op het formulier een adres heeft. Kies daarvoor een dienst die in de EU verwerkt, en werk dan `privacy.html` bij.
+- De site plaatst geen cookies en meet niets. Komt er wel een meting, pas dan `privacy.html` aan.
+- Geen geheimen in de repo. Alleen publieke content.
 
-Voorgestelde mapstructuur:
+## 8. Deployment: GitHub en Cloudflare
 
-```
-website/
-├── src/
-│   ├── pages/index.astro
-│   ├── components/      (Hero, Probleem, Stappen, Voorbeeld, Vertrouwen, Abonnementen, FAQ)
-│   └── styles/
-├── public/              (logo, afbeeldingen, favicon)
-├── astro.config.mjs
-└── package.json
-```
+1. Elke push naar `main` gaat automatisch live.
+2. Elke andere branch krijgt een eigen preview-link om wijzigingen te bekijken voor ze live gaan.
 
-## 8. Deployment: GitHub en Cloudflare Pages
+Werkwijze voor wijzigingen: nieuwe branch, push, preview bekijken, pull request, mergen naar `main`.
 
-1. Zet de site in een eigen GitHub-repo.
-2. Maak in Cloudflare een Pages-project en koppel de repo.
-3. Build command: `npm run build`. Output directory: `dist`.
-4. Elke push naar `main` gaat automatisch live.
-5. Elke andere branch krijgt een eigen preview-link om wijzigingen te bekijken voor ze live gaan.
-6. Koppel het domein in Cloudflare. HTTPS is automatisch.
-7. Zet Cloudflare Web Analytics aan.
+## 9. Controle voor livegang
 
-Werkwijze voor wijzigingen: nieuwe branch, push, preview bekijken, mergen naar `main`.
-
-## 9. Definition of done
-
-- [ ] Eén pagina, negen blokken, één knop.
-- [ ] Alle teksten volgen de regels in sectie 3.
-- [ ] De EU-tekst is gecontroleerd tegen de lijst in sectie 4.
-- [ ] Voorbeeldflow staat erop, anoniem.
-- [ ] Demo-aanvraag werkt en komt binnen.
-- [ ] Privacyverklaring staat erop.
-- [ ] Werkt op telefoon en laptop.
-- [ ] Live via GitHub en Cloudflare Pages op het eigen domein.
+- [ ] Alleen €1.495 en €1.045 per maand staan als prijs op de site, exclusief btw.
+- [ ] De EU-tekst is gecontroleerd tegen de lijst in sectie 4. Tot die tijd staat er geen EU-belofte op de site.
+- [ ] Moos heeft `privacy.html` nagekeken.
+- [ ] Geen zichtbare TODO, geen klantnaam, geen concurrent.
+- [ ] Alle links en ankers werken, in beide talen.
+- [ ] Elke pagina is bekeken op 390 px en 1440 px breed.
