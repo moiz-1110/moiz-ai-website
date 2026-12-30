@@ -180,8 +180,9 @@ main :focus-visible, .mz-dark :focus-visible { outline: 3px solid var(--mz-green
 .mz-tbl tbody th { font-size: clamp(21px, 2vw, 30px); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
 .mz-tbl tbody th span { display: block; font-size: 16px; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--mz-muted); margin-top: 4px; }
 .mz-tbl td { font-size: clamp(26px, 3vw, 44px); font-weight: 800; letter-spacing: -.04em; line-height: 1; white-space: nowrap; }
+.mz-tbl td span { display: block; font-size: 16px; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--mz-muted); margin-top: 6px; white-space: normal; }
 .mz-tbl td.mz-tbl__alt { font-size: 17px; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--mz-muted); white-space: normal; }
-@media (max-width: 559px) { .mz-tbl th, .mz-tbl td { padding-right: 14px; } .mz-tbl td.mz-tbl__alt { font-size: 14px; } .mz-tbl td { font-size: 22px; } .mz-tbl tbody th { font-size: 19px; } .mz-tbl tbody th span { font-size: 14px; } }
+@media (max-width: 559px) { .mz-tbl th, .mz-tbl td { padding-right: 14px; } .mz-tbl td.mz-tbl__alt, .mz-tbl td span { font-size: 14px; } .mz-tbl td { font-size: 22px; } .mz-tbl tbody th { font-size: 19px; } .mz-tbl tbody th span { font-size: 14px; } }
 
 /* ---------- werkdagen ---------- */
 .day { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
