@@ -19,7 +19,7 @@ De site verkoopt één product: **het AI-platform voor de verkoop van handelsbed
 ## 3. Regels voor de teksten
 
 - Je en jij, korte zinnen, gewone taal. Geen AI-hype. CRM en PIM mogen, met één keer uitleg: klanten en producten.
-- **Prijzen:** op de site staat alleen de prijslijst van 25 december 2026: Klein (1 of 2 personen, minder dan 1.000 producten en tot 50 klanten) €795, Team (3 tot 15) €1.195 tot 1.000 producten en €1.495 daarboven, Groot (16 tot 50) €3.000 met inrichten inbegrepen (Moos, 30 december 2026). Inrichten en gegevens op orde brengen gaan bij Klein en Team op uurbasis; het uurtarief staat niet op de site. Zolang de actie loopt staat er ook 30% korting, zonder bedrag. Altijd exclusief btw, en dat staat erbij. Geen bedrag of uurtarief voor het inrichten, geen interne kosten, uren of marges.
+- **Prijzen:** op de site staat alleen de prijslijst van 25 december 2026: Klein (1 of 2 personen, minder dan 1.000 producten en tot 50 klanten) €795, Team (3 tot 15) €1.195 tot 1.000 producten en €1.495 daarboven, Groot (16 tot 50) €3.000 met alles inbegrepen, ook onboarding en gegevens op orde brengen (Moos, 30 december 2026). Bij Klein en Team gaat onboarding op uurbasis; het uurtarief staat niet op de site. Op de site heet het "onboarding", niet "inrichten". Zolang de actie loopt staat er ook 30% korting, zonder bedrag. Altijd exclusief btw, en dat staat erbij. Geen bedrag of uurtarief voor het inrichten, geen interne kosten, uren of marges.
 - **Actie eerste drie klanten:** staat aan of uit op één plek, `ACTIE_EERSTE_DRIE_KLANTEN` in `assets/moiz.js`. Op `false` verdwijnt het blok in beide talen. Geen aftelklok en geen aantal vrije plekken.
 - Verzin niets: geen klantnamen, resultaten, reviews, levertijden, certificaten of garanties. Ontbreekt iets, zet dan `<!-- TODO: ... -->` in de code. Een TODO is nooit zichtbaar op de site.
 - Voorbeeldschermen zijn gewone HTML met verzonnen bedrijfsnamen en bedragen, en dragen zichtbaar het label "Voorbeeld".
@@ -59,7 +59,7 @@ Klopt een van deze punten niet, schrijf dan "ons platform draait in de EU" en la
 
 | Pagina | Inhoud |
 |---|---|
-| `index.html` | Hero met de bellijst, herken je dit, werk met AI zonder het zelf uit te zoeken, vier onderdelen, overzicht van functies (schakelaars, zonder prijs ernaast), data op orde, zo start je, prijs kort, wie erachter zit, veelgestelde vragen |
+| `index.html` | Hero met de bellijst, herken je dit, dit levert het op (vijf opbrengsten), werk met AI zonder het zelf uit te zoeken, vier onderdelen, overzicht van functies (schakelaars, zonder prijs ernaast), AI is zo goed als je data, zo start je, prijs kort, wie erachter zit, veelgestelde vragen |
 | `platform.html` | Klanten, Producten, Orders en Inzicht, elk met één voorbeeldscherm en één voorbeeld. Daarna koppelingen en veiligheid |
 | `pricing.html` | Vanaf €795 per maand en wat erin zit, de prijstabel, de actie, inrichten in vier stappen, voorwaarden, veelgestelde vragen |
 | `use-cases.html` | Vier werkdagen (accountmanager, binnendienst, inkoper, directie), de vragen die Moiz elke dag beantwoordt, en een blok "Hier bouwen we nu aan" met het label "Nog niet beschikbaar" |
