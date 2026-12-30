@@ -59,7 +59,7 @@ Klopt een van deze punten niet, schrijf dan "ons platform draait in de EU" en la
 
 | Pagina | Inhoud |
 |---|---|
-| `index.html` | Hero met de bellijst, herken je dit, dit levert het op (vijf opbrengsten), werk met AI zonder het zelf uit te zoeken, vier onderdelen, overzicht van functies (schakelaars, zonder prijs ernaast), AI is zo goed als je data, zo start je, prijs kort, wie erachter zit, veelgestelde vragen |
+| `index.html` | Hero met de bellijst, herken je dit, dit levert het op (vijf opbrengsten), werk met AI zonder het zelf uit te zoeken, vier onderdelen, zo ziet dat er op een dag uit (voorbeelden; wat nog niet gebouwd is draagt het label "Binnenkort"), AI is zo goed als je data, zo start je, prijs kort, wie erachter zit, veelgestelde vragen |
 | `platform.html` | Klanten, Producten, Orders en Inzicht, elk met één voorbeeldscherm en één voorbeeld. Daarna koppelingen en veiligheid |
 | `pricing.html` | Vanaf €795 per maand en wat erin zit, de prijstabel, de actie, inrichten in vier stappen, voorwaarden, veelgestelde vragen |
 | `use-cases.html` | Vier werkdagen (accountmanager, binnendienst, inkoper, directie), de vragen die Moiz elke dag beantwoordt, en een blok "Hier bouwen we nu aan" met het label "Nog niet beschikbaar" |
