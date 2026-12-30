@@ -158,6 +158,10 @@ main :focus-visible, .mz-dark :focus-visible { outline: 3px solid var(--mz-green
 @media (prefers-reduced-motion: no-preference) { .sw__track, .sw__track i { transition: left .15s, background-color .15s; } }
 @media (max-width: 899px) { .swb { grid-template-columns: minmax(0, 1fr); } .swb__price { position: static; } }
 @media (max-width: 479px) { .sw__desc { padding-left: 0; } }
+/* overzicht van functies zonder prijs ernaast */
+.swb--solo { grid-template-columns: minmax(0, 1fr); }
+.swb--solo > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(32px, 5vw, 80px); align-items: start; }
+@media (max-width: 899px) { .swb--solo > div { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- prijzen ---------- */
 .mz-btw { display: inline-block; font-size: 15px; font-weight: 700; border: 1px solid var(--mz-line); border-radius: 99px; padding: 5px 14px; }
@@ -166,6 +170,18 @@ main :focus-visible, .mz-dark :focus-visible { outline: 3px solid var(--mz-green
 .mz-actie__amt small { font-size: .32em; letter-spacing: -.01em; font-weight: 700; white-space: nowrap; }
 .mz-actie__was { font-size: 17px; margin: 0; }
 @media (max-width: 899px) { .mz-actie { grid-template-columns: minmax(0, 1fr); } }
+
+/* prijstabel: groepen (personen) tegen aantal producten */
+.mz-tblwrap { overflow-x: auto; }
+.mz-tbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.mz-tbl th, .mz-tbl td { text-align: left; padding: 22px 24px 22px 0; border-top: 1px solid var(--mz-line); vertical-align: baseline; }
+.mz-tbl tbody tr:last-child > * { border-bottom: 1px solid var(--mz-line); }
+.mz-tbl thead th { font-size: 15px; font-weight: 700; color: var(--mz-muted); border-top: 2px solid var(--mz-ink); padding-block: 14px; }
+.mz-tbl tbody th { font-size: clamp(21px, 2vw, 30px); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.mz-tbl tbody th span { display: block; font-size: 16px; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--mz-muted); margin-top: 4px; }
+.mz-tbl td { font-size: clamp(26px, 3vw, 44px); font-weight: 800; letter-spacing: -.04em; line-height: 1; white-space: nowrap; }
+.mz-tbl td.mz-tbl__alt { font-size: 17px; font-weight: 400; letter-spacing: 0; line-height: 1.5; color: var(--mz-muted); white-space: normal; }
+@media (max-width: 559px) { .mz-tbl th, .mz-tbl td { padding-right: 14px; } .mz-tbl td.mz-tbl__alt { font-size: 14px; } .mz-tbl td { font-size: 22px; } .mz-tbl tbody th { font-size: 19px; } .mz-tbl tbody th span { font-size: 14px; } }
 
 /* ---------- werkdagen ---------- */
 .day { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(28px, 5vw, 80px); align-items: start; }

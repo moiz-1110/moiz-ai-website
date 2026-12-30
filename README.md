@@ -8,17 +8,18 @@ De site verkoopt één product: **het AI-platform voor de verkoop van handelsbed
 
 ## 2. Het verhaal
 
-- **Voor wie:** kleinere Nederlandse handelsbedrijven en groothandels met vaste zakelijke klanten, die met Exact Online werken.
-- **Hoofdbelofte:** "Elke maandag weet je welke klanten je moet bellen, en waarom."
-- **Wat het is:** klanten, producten en orders op één plek, met AI die het voorwerk doet.
+- **Voor wie:** groothandels, merken en importeurs met eigen verkopers, veel producten en een eigen magazijn. Welk systeem ze gebruiken maakt niet uit (besluit van 28 december 2026).
+- **Hoofdbelofte:** "Weet elke ochtend welke klant je moet bellen."
+- **Vaste regel:** code rekent, AI legt uit, een mens beslist.
+- **Wat het is:** één centraal overzicht van je verkoop, je inkoop en wat er door je bedrijf loopt (klanten, producten, orders en voorraad), met AI die het voorwerk doet. De klant hoeft zelf geen tools te zoeken, niets te bouwen en geen prompts te schrijven.
 - **Vier onderdelen:** Klanten (CRM), Producten (PIM), Orders en Inzicht.
-- **Hoe je start:** het platform werkt bovenop Exact. Je hoeft je huidige systemen niet meteen te vervangen. Eerst kijken we samen hoe de gegevens ervoor staan.
+- **Hoe je start:** demo, daarna één keer gratis een check op drie jaar orders (klantnummers, geen namen), dan een setupdag en ongeveer een week inrichten. Het platform werkt bovenop de systemen die er al zijn. Zeg nooit dat een koppeling er al is als dat niet zo is: een nieuw systeem begint met een export van de orders.
 - **Wie beslist:** AI bereidt voor. Een medewerker keurt goed voordat er iets naar een ander programma of naar een klant gaat.
 
 ## 3. Regels voor de teksten
 
 - Je en jij, korte zinnen, gewone taal. Geen AI-hype. CRM en PIM mogen, met één keer uitleg: klanten en producten.
-- **Prijzen:** op de site staan alleen €1.495 per maand en, zolang de actie loopt, €1.045 per maand. Altijd exclusief btw, en dat staat erbij. Geen bedrag of uurtarief voor het inrichten, geen interne kosten, uren of marges.
+- **Prijzen:** op de site staat alleen de prijslijst van 25 december 2026: Klein (1 of 2 personen, tot 1.000 producten en 250 klanten) €795, Team (3 tot 15) €1.195 of €1.495, Groot (16 tot 50) €2.395 of €2.995 per maand. Bij Team en Groot geldt het eerste bedrag tot 1.000 producten, het tweede daarboven. De prijs begint bij €795 (Moos, 30 december 2026); de grens van 250 klanten is een eerste keuze en mag nog schuiven. Zolang de actie loopt staat er ook 30% korting, zonder bedrag. Altijd exclusief btw, en dat staat erbij. Geen bedrag of uurtarief voor het inrichten, geen interne kosten, uren of marges.
 - **Actie eerste drie klanten:** staat aan of uit op één plek, `ACTIE_EERSTE_DRIE_KLANTEN` in `assets/moiz.js`. Op `false` verdwijnt het blok in beide talen. Geen aftelklok en geen aantal vrije plekken.
 - Verzin niets: geen klantnamen, resultaten, reviews, levertijden, certificaten of garanties. Ontbreekt iets, zet dan `<!-- TODO: ... -->` in de code. Een TODO is nooit zichtbaar op de site.
 - Voorbeeldschermen zijn gewone HTML met verzonnen bedrijfsnamen en bedragen, en dragen zichtbaar het label "Voorbeeld".
@@ -58,10 +59,10 @@ Klopt een van deze punten niet, schrijf dan "ons platform draait in de EU" en la
 
 | Pagina | Inhoud |
 |---|---|
-| `index.html` | Hero met de maandaglijst, herken je dit, vier onderdelen, schakelaars per functie, data op orde, prijs kort, veelgestelde vragen |
+| `index.html` | Hero met de bellijst, herken je dit, werk met AI zonder het zelf uit te zoeken, vier onderdelen, overzicht van functies (schakelaars, zonder prijs ernaast), data op orde, zo start je, prijs kort, wie erachter zit, veelgestelde vragen |
 | `platform.html` | Klanten, Producten, Orders en Inzicht, elk met één voorbeeldscherm en één voorbeeld. Daarna koppelingen en veiligheid |
-| `pricing.html` | €1.495 per maand en wat erin zit, de actie, inrichten in vier stappen, voorwaarden, veelgestelde vragen |
-| `use-cases.html` | Drie werkdagen: accountmanager, binnendienst en directie |
+| `pricing.html` | Vanaf €795 per maand en wat erin zit, de prijstabel, de actie, inrichten in vier stappen, voorwaarden, veelgestelde vragen |
+| `use-cases.html` | Vier werkdagen (accountmanager, binnendienst, inkoper, directie), de vragen die Moiz elke dag beantwoordt, en een blok "Hier bouwen we nu aan" met het label "Nog niet beschikbaar" |
 | `about.html` | Moos Dekker, oprichter. Je praat direct met degene die het bouwt |
 | `contact.html` | Demo plannen: formulier, bellen, WhatsApp en mail |
 | `privacy.html` | Privacyverklaring: alleen wat de site echt doet |
@@ -73,7 +74,7 @@ Elke pagina staat ook in het Engels in `en/`, met dezelfde bedragen. Het verborg
 - Groot, rustig en direct: grote vette koppen van maximaal acht woorden, veel witruimte, één boodschap per blok.
 - Kleuren: wit, bijna-zwart en groen `#15803d`. Groen alleen voor knoppen, keuzes en wat actief is.
 - Lettertype: Urbanist. Lijnen en ruimte in plaats van kaarten en schaduwen.
-- **Herkenningspunt: de maandaglijst.** Een strakke lijst met klanten, een reden om te bellen en een bedrag. In de hero en op de platformpagina.
+- **Herkenningspunt: de bellijst.** Een strakke lijst met klanten, een reden om te bellen en een bedrag. In de hero en op de platformpagina.
 - Eén donker blok per pagina: contact en footer onderaan.
 - Weinig beweging, en uit bij `prefers-reduced-motion`. Geen stockfoto's.
 
@@ -96,7 +97,7 @@ Werkwijze voor wijzigingen: nieuwe branch, push, preview bekijken, pull request,
 
 ## 9. Controle voor livegang
 
-- [ ] Alleen €1.495 en €1.045 per maand staan als prijs op de site, exclusief btw.
+- [ ] Alleen de bedragen uit de prijslijst staan op de site, exclusief btw.
 - [ ] De EU-tekst is gecontroleerd tegen de lijst in sectie 4. Tot die tijd staat er geen EU-belofte op de site.
 - [ ] Moos heeft `privacy.html` nagekeken.
 - [ ] Geen zichtbare TODO, geen klantnaam, geen concurrent.
